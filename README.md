@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 黄金の時計 (Golden Hybrid Clock)
 
-## Getting Started
+このプロジェクトは、アナログ時計の優雅さとデジタル時計の利便性を融合させた、プレミアムな黄金の時計アプリケーションです。
 
-First, run the development server:
+## 技術スタック
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **フレームワーク**: Next.js 15 (App Router)
+- **言語**: TypeScript
+- **スタイリング**: Tailwind CSS 4
+- **アニメーション**: Framer Motion
+- **ユーティリティ**: clsx, tailwind-merge
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## セットアップ手順
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **依存関係のインストール**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **開発サーバーの起動**
+   ```bash
+   npm run dev
+   ```
+   ブラウザで [http://localhost:3000](http://localhost:3000) を開いて確認してください。
 
-## Learn More
+3. **ビルド**
+   ```bash
+   npm run build
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## 設計のポイント
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **黄金のグラデーション**: 複数の金色のトーンを組み合わせ、リアルで高級感のある質感を再現しました。
+- **ガラスモフィズム**: `backdrop-blur` を使用し、時計の文字盤に半透明のガラス効果を与えています。
+- **スムーズなアニメーション**: Framer Motion の `spring` アニメーションを使用して、時計の針の動きを自然に表現しています。
+- **ハイブリッド表示**: 中央にアナログの針、下部にデジタルの時刻を表示することで、一目で時間を把握しやすくしています。
