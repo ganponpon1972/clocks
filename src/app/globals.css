@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-gold-light: #FFE55C;
+  --color-gold-primary: #D4AF37;
+  --color-gold-secondary: #C5A028;
+  --color-gold-dark: #996515;
+  --color-gold-accent: #FFD700;
+  --color-gold-rim: #B8860B;
 }
 
 @media (prefers-color-scheme: dark) {
