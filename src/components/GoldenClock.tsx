@@ -9,6 +9,7 @@ type TimeState = {
     minutes: number
     seconds: number
     digital: string
+    dateDisplay: string
 }
 
 export const GoldenClock = () => {
@@ -30,7 +31,13 @@ export const GoldenClock = () => {
                     minute: '2-digit',
                     second: '2-digit',
                     hour12: false
-                })
+                }),
+                dateDisplay: now.toLocaleDateString('ja-JP', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                    weekday: 'short'
+                }).replace(/\s+/g, '') // 余計な空白を削除して（月）や（火）のような形式に近づける
             })
         }
 
@@ -100,7 +107,7 @@ export const GoldenClock = () => {
             {/* 詳細なデジタル表示 */}
             <div className="bg-white/10 backdrop-blur-md px-6 py-3 rounded-xl border border-gold-rim/30 shadow-xl">
                 <span className="text-3xl font-bold bg-gradient-to-r from-gold-light via-gold-primary to-gold-dark bg-clip-text text-transparent">
-                    {time.digital}
+                    {time.dateDisplay}
                 </span>
             </div>
         </div>
